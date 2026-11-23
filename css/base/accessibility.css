@@ -1,0 +1,10 @@
+:focus-visible {
+  outline: 2px solid #1e4a31;
+  outline-offset: 3px;
+}
+
+.ticker :focus-visible,
+.download-section :focus-visible,
+.footer :focus-visible {
+  outline-color: #f4c5d2;
+}

@@ -1,0 +1,27 @@
+.site-shell {
+  overflow: hidden;
+}
+
+.container {
+  width: min(1180px, calc(100% - 64px));
+  margin: 0 auto;
+}
+
+.section-pad {
+  padding: 118px 0;
+}
+
+@media (max-width: 760px) {
+  .container {
+    width: min(100% - 38px, 540px);
+  }
+  .section-pad {
+    padding: 82px 0;
+  }
+}
+
+@media (min-width: 1500px) {
+  .container {
+    width: min(1280px, calc(100% - 128px));
+  }
+}

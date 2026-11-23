@@ -1,0 +1,113 @@
+.quote-section {
+  position: relative;
+  padding: 130px 0;
+  text-align: center;
+  background: #fdf2f4;
+  border-bottom: 1px solid rgba(216, 137, 162, 0.18);
+  overflow: hidden;
+}
+
+.quote-leaf {
+  position: absolute;
+  pointer-events: none;
+  color: rgba(216, 137, 162, 0.15);
+}
+
+.quote-leaf-a {
+  font-size: 180px;
+  top: -20px;
+  left: 2%;
+  transform: rotate(-25deg);
+}
+
+.quote-leaf-b {
+  font-size: 160px;
+  bottom: -10px;
+  right: 3%;
+  transform: rotate(20deg);
+}
+
+.quote-inner {
+  max-width: 740px;
+  position: relative;
+  z-index: 2;
+}
+
+.quote-mark {
+  font-family: 'Playfair Display', serif;
+  font-size: 110px;
+  line-height: 0.5;
+  color: #df8da5;
+  margin-top: 40px;
+  margin-bottom: 20px;
+}
+
+.quote-section h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(42px, 4.8vw, 64px);
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -2px;
+  margin: 15px 0 22px;
+}
+
+.quote-section p {
+  font-size: 16px;
+  line-height: 1.9;
+  color: #6d8070;
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.quote-desc {
+  font-size: 16px;
+  line-height: 1.9;
+  color: #6d8070;
+  max-width: 560px;
+  margin: 24px auto 0;
+}
+
+.quote-sign {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 17px;
+  color: #8fa091;
+  margin-top: 30px;
+}
+
+.quote-sign span {
+  font-style: normal;
+  font-weight: 600;
+  color: #1e4a31;
+}
+
+.quote-sign i {
+  font-style: normal;
+  color: #df8da5;
+  margin-left: 5px;
+}
+
+@media (max-width: 760px) {
+  .quote-section {
+    padding: 95px 0;
+  }
+  .quote-mark {
+    font-size: 80px;
+    margin-top: 28px;
+  }
+  .quote-section h2 {
+    font-size: clamp(39px, 10vw, 53px);
+  }
+  .quote-section p {
+    font-size: 14px;
+    padding: 0 15px;
+  }
+  .quote-leaf-a {
+    font-size: 130px;
+    left: -50px;
+  }
+  .quote-leaf-b {
+    font-size: 120px;
+    right: -42px;
+  }
+}

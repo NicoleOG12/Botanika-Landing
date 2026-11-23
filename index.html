@@ -32,8 +32,27 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Give+You+Glory&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
   <link rel="icon" type="image/webp" href="assets/favicon.webp" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
-  <link rel="stylesheet" href="styles.css" />
+  <!-- Estilos (a ORDEM importa por causa da cascata: base → layout → componentes → seções → utils) -->
+  <link rel="stylesheet" href="css/base/reset.css" />
+  <link rel="stylesheet" href="css/base/accessibility.css" />
+  <link rel="stylesheet" href="css/layout/container.css" />
+  <link rel="stylesheet" href="css/layout/header.css" />
+  <link rel="stylesheet" href="css/layout/footer.css" />
+  <link rel="stylesheet" href="css/components/brand.css" />
+  <link rel="stylesheet" href="css/components/buttons.css" />
+  <link rel="stylesheet" href="css/components/section-header.css" />
+  <link rel="stylesheet" href="css/sections/hero.css" />
+  <link rel="stylesheet" href="css/sections/hero-decor.css" />
+  <link rel="stylesheet" href="css/sections/hero-visual.css" />
+  <link rel="stylesheet" href="css/sections/ticker.css" />
+  <link rel="stylesheet" href="css/sections/experience.css" />
+  <link rel="stylesheet" href="css/sections/features.css" />
+  <link rel="stylesheet" href="css/sections/quote.css" />
+  <link rel="stylesheet" href="css/sections/download.css" />
+  <link rel="stylesheet" href="css/utils/animations.css" />
+  <link rel="stylesheet" href="css/utils/reduced-motion.css" />
 </head>
+
 <body>
   <div class="site-shell">
     <header class="nav-wrap">
@@ -337,6 +356,8 @@
       </div>
     </footer>
   </div>
-  <script src="script.js"></script>
+  <script src="js/reveal.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/parallax.js"></script>
 </body>
 </html>

@@ -1,0 +1,150 @@
+.hero-deco {
+  position: absolute;
+  pointer-events: none;
+  z-index: 1;
+  user-select: none;
+}
+
+.deco-dots {
+  width: 120px;
+  height: 120px;
+  left: 3%;
+  bottom: 90px;
+  background-image: radial-gradient(circle, rgba(30, 74, 49, 0.22) 1.5px, transparent 1.8px);
+  background-size: 16px 16px;
+  -webkit-mask-image: radial-gradient(circle, #000 35%, transparent 75%);
+  mask-image: radial-gradient(circle, #000 35%, transparent 75%);
+}
+
+.deco-flower {
+  color: #d889a2;
+  animation: decoSway 7s ease-in-out infinite;
+}
+
+.deco-flower-a {
+  font-size: 54px;
+  top: 150px;
+  left: 44%;
+  opacity: 0.35;
+  --deco-rot: -14deg;
+}
+
+.deco-flower-b {
+  font-size: 38px;
+  bottom: 130px;
+  left: 47%;
+  opacity: 0.3;
+  color: #7da184;
+  animation-delay: -2.5s;
+  --deco-rot: 20deg;
+}
+
+.deco-flower-c {
+  font-size: 30px;
+  top: 118px;
+  right: 4%;
+  opacity: 0.4;
+  animation-delay: -4s;
+  --deco-rot: 10deg;
+}
+
+.deco-flower-d {
+  font-size: 46px;
+  top: 150px;
+  left: 2%;
+  opacity: 0.35;
+  animation-delay: -1s;
+  --deco-rot: -20deg;
+}
+
+.deco-flower-e {
+  font-size: 34px;
+  top: 400px;
+  left: 1%;
+  opacity: 0.3;
+  color: #7da184;
+  animation-delay: -3.5s;
+  --deco-rot: 15deg;
+}
+
+.deco-flower-f {
+  font-size: 28px;
+  bottom: 230px;
+  left: 8%;
+  opacity: 0.4;
+  animation-delay: -5s;
+  --deco-rot: -8deg;
+}
+
+.deco-spark {
+  color: #d889a2;
+  animation: decoTwinkle 4s ease-in-out infinite;
+}
+
+.deco-spark-a {
+  font-size: 18px;
+  top: 215px;
+  left: 6%;
+}
+
+.deco-spark-b {
+  font-size: 14px;
+  top: 300px;
+  right: 9%;
+  color: #7da184;
+  animation-delay: -1.5s;
+}
+
+.deco-spark-c {
+  font-size: 46px;
+  line-height: 1;
+  bottom: 170px;
+  right: 14%;
+  animation-delay: -3s;
+}
+
+@media (max-width: 760px) {
+  .deco-flower-a {
+    top: 100px;
+    left: auto;
+    right: 18%;
+    font-size: 40px;
+  }
+  .deco-flower-b {
+    bottom: 60px;
+    left: 8%;
+    font-size: 30px;
+  }
+  .deco-flower-c {
+    top: 95px;
+    right: 5%;
+    font-size: 24px;
+  }
+  .deco-flower-d {
+    font-size: 28px;
+    top: 105px;
+    left: 3%;
+  }
+  .deco-flower-e {
+    font-size: 22px;
+    top: 330px;
+    left: 2%;
+  }
+  .deco-flower-f {
+    display: none;
+  }
+  .deco-dots {
+    left: auto;
+    right: 4%;
+    bottom: 120px;
+    width: 90px;
+    height: 90px;
+  }
+  .deco-spark-a {
+    top: 120px;
+    left: 5%;
+  }
+  .deco-spark-b {
+    top: 400px;
+  }
+}

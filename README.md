@@ -79,18 +79,52 @@ Depois, acesse <http://localhost:5500>.
 
 ```text
 Botanika-Landing-Page/
-├── index.html          # Estrutura e conteúdo da página
-├── styles.css          # Estilos e responsividade
-├── script.js           # Animações de entrada, menu e parallax
-├── Botanika.apk        # APK para download
+├── index.html                  # Estrutura e conteúdo da página
+├── Botanika.apk                # APK para download
+├── css/
+│   ├── base/
+│   │   ├── reset.css           # Reset e estilos globais (html, body, a, img)
+│   │   └── accessibility.css   # Foco visível para teclado
+│   ├── layout/
+│   │   ├── container.css       # .site-shell, .container, .section-pad
+│   │   ├── header.css          # Navegação e menu responsivo
+│   │   └── footer.css          # Rodapé
+│   ├── components/
+│   │   ├── brand.css           # Logo + nome (header e footer)
+│   │   ├── buttons.css         # Botões e links de ação
+│   │   └── section-header.css  # Kicker e títulos de seção
+│   ├── sections/
+│   │   ├── hero.css            # Texto, botões e nota do hero
+│   │   ├── hero-decor.css      # Flores, brilhos e pontos decorativos
+│   │   ├── hero-visual.css     # Mockups de celular e cards flutuantes
+│   │   ├── ticker.css          # Faixa animada com o manifesto
+│   │   ├── experience.css      # Seção "A experiência"
+│   │   ├── features.css        # Seção "Recursos do app"
+│   │   ├── quote.css           # Seção "Nossa essência"
+│   │   └── download.css        # Seção de download
+│   └── utils/
+│       ├── animations.css      # Keyframes e efeito .reveal
+│       └── reduced-motion.css  # prefers-reduced-motion (carregar por último)
+├── js/
+│   ├── reveal.js               # Animações de entrada ao rolar
+│   ├── menu.js                 # Menu responsivo (Esc, clique fora, aria-expanded)
+│   └── parallax.js             # Parallax sutil dos mockups no desktop
 └── assets/
-    ├── Logos/          # Logos (verde e rosa)
-    ├── Telas/          # Telas do app em .webp
+    ├── Logos/                  # Logos (verde e rosa)
+    ├── Telas/                  # Telas do app em .webp
     ├── plant_monstera.webp
-    ├── og-image.jpg    # Imagem de compartilhamento (1200×630)
+    ├── og-image.jpg            # Imagem de compartilhamento (1200×630)
     ├── apple-touch-icon.png
     └── favicon.webp
 ```
+
+### Convenções do CSS
+
+- **Uma pasta por responsabilidade:** `base` → `layout` → `components` → `sections` → `utils`.
+- **Media queries ficam junto do componente/seção** a que pertencem, no fim de cada arquivo.
+- **A ordem dos `<link>` no `index.html` importa** (cascata do CSS). Ao criar um arquivo novo, mantenha
+  `utils/animations.css` e `utils/reduced-motion.css` por último.
+- Nova seção da página? Crie `css/sections/nome.css` e adicione o `<link>` antes de `utils/`.
 
 ## ✿ Download do app
 

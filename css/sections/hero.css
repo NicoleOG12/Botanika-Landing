@@ -1,0 +1,195 @@
+.hero {
+  min-height: 850px;
+  padding-top: 170px;
+  padding-bottom: 28px;
+  position: relative;
+  background: radial-gradient(ellipse at 75% 45%, #e3ede0 0%, transparent 42%), #faf8f2;
+}
+
+.hero-inner {
+  display: grid;
+  grid-template-columns: 0.92fr 1.08fr;
+  align-items: center;
+  min-height: 590px;
+  position: relative;
+  z-index: 2;
+}
+
+.hero-copy {
+  padding: 16px 0 40px;
+  position: relative;
+  z-index: 3;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(58px, 6.2vw, 88px);
+  line-height: 0.99;
+  letter-spacing: -4.2px;
+  font-weight: 500;
+  margin: 27px 0 25px;
+  color: #1e4a31;
+}
+
+.hero h1 em {
+  font-weight: 500;
+  color: #d889a2;
+}
+
+.period {
+  color: #d889a2;
+}
+
+.hero-lead {
+  font-size: 17px;
+  line-height: 1.8;
+  color: #637766;
+  max-width: 480px;
+  margin: 0;
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-top: 36px;
+}
+
+.hero-note {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  font-size: 13px;
+  color: #7b8e7e;
+  margin-top: 38px;
+}
+
+.note-flower {
+  color: #d889a2;
+  font-size: 15px;
+}
+
+.hero-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 10px;
+  letter-spacing: 0.15em;
+  color: #98a496;
+  position: relative;
+  z-index: 2;
+}
+
+.scroll-cue {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.scroll-cue span {
+  width: 1px;
+  height: 27px;
+  background: #d889a2;
+  display: inline-block;
+}
+
+@media (max-width: 1000px) {
+  .hero-inner {
+    grid-template-columns: 1fr 1fr;
+  }
+  .hero h1 {
+    font-size: 68px;
+  }
+}
+
+@media (max-width: 900px) {
+  .hero {
+    padding-top: 130px;
+    min-height: auto;
+  }
+  .hero-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    min-height: 0;
+  }
+  .hero-copy {
+    padding: 15px 0 0;
+  }
+  .hero h1 {
+    font-size: clamp(58px, 11vw, 80px);
+  }
+}
+
+@media (max-width: 760px) {
+  .hero {
+    padding-top: 130px;
+    padding-bottom: 82px;
+    min-height: auto;
+  }
+  .hero-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    min-height: 0;
+  }
+  .hero-copy {
+    padding: 15px 0 0;
+  }
+  .hero h1 {
+    font-size: clamp(58px, 13vw, 76px);
+    letter-spacing: -3px;
+    margin: 22px 0;
+  }
+  .hero-lead {
+    font-size: 15px;
+    max-width: 420px;
+  }
+  .hero-actions {
+    gap: 17px;
+    flex-wrap: wrap;
+    margin-top: 26px;
+  }
+  .hero-note {
+    margin-top: 27px;
+  }
+  .hero-bottom {
+    font-size: 9px;
+  }
+  .hero-bottom > span:first-child {
+    max-width: 120px;
+    line-height: 1.5;
+  }
+  .scroll-cue {
+    gap: 6px;
+  }
+  .scroll-cue span {
+    height: 20px;
+  }
+}
+
+@media (max-width: 390px) {
+  .hero h1 {
+    font-size: 55px;
+  }
+  .hero-bottom > span:last-child {
+    display: none;
+  }
+  .hero-actions {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 360px) {
+  .hero h1 {
+    font-size: 46px;
+    letter-spacing: -2.4px;
+  }
+}
+
+@media (max-height: 520px) and (orientation: landscape) {
+  .hero {
+    padding-top: 110px;
+  }
+}

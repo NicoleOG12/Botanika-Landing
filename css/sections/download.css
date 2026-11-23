@@ -1,0 +1,194 @@
+.download-section {
+  background: #183c27;
+  color: #faf8f2;
+  position: relative;
+  padding: 110px 0 105px;
+  overflow: hidden;
+}
+
+.download-inner {
+  display: grid;
+  grid-template-columns: 1fr 0.8fr;
+  align-items: center;
+  min-height: 390px;
+  position: relative;
+  z-index: 1;
+}
+
+.download-copy h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(55px, 6vw, 78px);
+  line-height: 0.98;
+  letter-spacing: -2.8px;
+  font-weight: 500;
+  margin: 28px 0 20px;
+}
+
+.download-copy h2 span {
+  color: #e8a9ba;
+}
+
+.download-copy > p {
+  max-width: 420px;
+  color: #c2d0c3;
+  font-size: 16px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.download-hint {
+  display: block;
+  margin-top: 14px;
+  color: #a6b9a7;
+  font-size: 12px;
+  letter-spacing: 0.03em;
+}
+
+.download-art {
+  height: 400px;
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+
+.download-ring {
+  position: absolute;
+  width: 360px;
+  height: 360px;
+  border: 1px solid #6d8a73;
+  border-radius: 50%;
+  box-shadow: 0 0 0 36px rgba(255, 255, 255, 0.03), 0 0 0 72px rgba(255, 255, 255, 0.02);
+}
+
+.download-phone {
+  position: relative;
+  z-index: 2;
+  width: 220px;
+  height: 440px;
+  border: 5px solid #132c1d;
+  border-radius: 34px;
+  background: #17251c;
+  padding: 6px;
+  box-shadow: 0 25px 60px rgba(11, 29, 18, 0.65);
+  transform: rotate(7deg);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.download-phone:hover {
+  transform: rotate(5deg) translateY(-6px);
+  box-shadow: 0 30px 70px rgba(11, 29, 18, 0.8);
+}
+
+.download-screen {
+  width: 100%;
+  height: 100%;
+  border-radius: 26px;
+  overflow: hidden;
+  position: relative;
+  background: #17251c;
+  color: #1e4a31;
+  padding: 0;
+}
+
+.download-app-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+}
+
+.download-note {
+  position: absolute;
+  right: 0;
+  bottom: 55px;
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 20px;
+  line-height: 1.1;
+  color: #e8a9ba;
+  transform: rotate(-9deg);
+}
+
+.download-note span {
+  font-size: 28px;
+}
+
+.download-flower {
+  position: absolute;
+  color: #55785d;
+  opacity: 0.5;
+  font-size: 40px;
+}
+
+.flower-left {
+  top: 40px;
+  left: 40px;
+}
+
+.flower-right {
+  bottom: 40px;
+  right: 40px;
+}
+
+@media (max-width: 900px) {
+  .download-inner {
+    grid-template-columns: 1fr;
+    min-height: 0;
+  }
+  .download-art {
+    margin-top: 35px;
+  }
+}
+
+@media (max-width: 760px) {
+  .download-section {
+    padding: 80px 0 65px;
+  }
+  .download-copy h2 {
+    font-size: 62px;
+  }
+  .download-copy > p {
+    font-size: 15px;
+  }
+  .download-art {
+    height: 380px;
+    margin-top: 35px;
+  }
+  .download-ring {
+    width: 285px;
+    height: 285px;
+  }
+  .download-phone {
+    width: 190px;
+    height: 380px;
+  }
+  .download-note {
+    right: 3%;
+    bottom: 32px;
+  }
+}
+
+@media (max-width: 390px) {
+  .download-copy h2 {
+    font-size: 55px;
+  }
+}
+
+@media (max-width: 360px) {
+  .download-copy h2 {
+    font-size: 44px;
+    letter-spacing: -2px;
+  }
+  .download-art {
+    height: 340px;
+  }
+  .download-ring {
+    width: 250px;
+    height: 250px;
+  }
+  .download-phone {
+    width: 170px;
+    height: 340px;
+  }
+}
