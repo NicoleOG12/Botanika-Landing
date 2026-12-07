@@ -1,18 +1,18 @@
 <div align="center">
 
-<img src="assets/Logos/logo-verde.png" alt="Logo do Botanika" width="120" />
+<img src="assets/Logos/logo-verde.png" alt="Logo do BotâniKa" width="120" />
 
-# botanika
+# BotâniKa
 
 ### Seu jardim. Seu *próprio* ritmo.
 
-Landing page do **Botanika**, o app gratuito para Android que ajuda você a descobrir plantas,
+Landing page do **BotâniKa**, o app gratuito para Android que ajuda você a descobrir plantas,
 criar pequenos rituais de cuidado e ver o jardim florescer, um dia de cada vez.
 
 <br />
 
 [![Ver site](https://img.shields.io/badge/ver_o_site-botanika--landing.vercel.app-1e4a31?style=for-the-badge&logo=vercel&logoColor=faf8f2)](https://botanika-landing.vercel.app/)
-[![Baixar APK](https://img.shields.io/badge/baixar-APK_para_Android-f4c5d2?style=for-the-badge&logo=android&logoColor=1e4a31)](Botanika.apk)
+[![Baixar APK](https://img.shields.io/badge/baixar-APK_para_Android-f4c5d2?style=for-the-badge&logo=android&logoColor=1e4a31)](BotâniKa.apk)
 
 ![HTML5](https://img.shields.io/badge/HTML5-1e4a31?style=flat-square&logo=html5&logoColor=faf8f2)
 ![CSS3](https://img.shields.io/badge/CSS3-1e4a31?style=flat-square&logo=css3&logoColor=faf8f2)
@@ -28,7 +28,7 @@ criar pequenos rituais de cuidado e ver o jardim florescer, um dia de cada vez.
 
 Não é sobre ter o jardim perfeito. É sobre **cultivar momentos**.
 
-Esta landing page apresenta o Botanika com a mesma calma do app: tipografia editorial,
+Esta landing page apresenta o BotâniKa com a mesma calma do app: tipografia editorial,
 paleta verde e rosa, mockups de celular e microinterações discretas. Tudo feito com
 **HTML, CSS e JavaScript puro**, sem frameworks e sem etapa de build.
 
@@ -78,7 +78,7 @@ Depois, acesse <http://localhost:5500>.
 ## ✳ Estrutura
 
 ```text
-Botanika-Landing-Page/
+BotâniKa-Landing-Page/
 ├── index.html                  # Estrutura e conteúdo da página
 ├── Botanika.apk                # APK para download
 ├── css/
@@ -152,6 +152,6 @@ O código do aplicativo está em [NicoleOG12/Botanika](https://github.com/Nicole
 
 **Feito com carinho para quem ama ver a vida crescer.**
 
-<sub>Botanika · Deixe a vida florescer</sub>
+<sub>BotâniKa · Deixe a vida florescer</sub>
 
 </div>
